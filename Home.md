@@ -1,4 +1,4 @@
-OBS Se annan res för tidigare commits. 
+OBS Se annan rep för tidigare commits. 
 
 loggbok
 
